@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+  <meta charset="utf-8">
+  <title>Yandere Simulator</title>
+  <base href="https://cdn.jsdelivr.net/gh/genizy/web-port@master/yandere-simulator/">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="Build/UnityLoader.js"></script>
+  <style>
+    html, body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      background: black;
+      overflow: hidden;
+    }
+    #unityContainer {
+      width: 100vw;
+      height: 100vh;
+    }
+  </style>
+</head>
+<body>
+  <div id="unityContainer"></div>
+  <script>
+    UnityLoader.instantiate("unityContainer", "Build/YandereSim.json");
+  </script>
+</body>
+</html>
